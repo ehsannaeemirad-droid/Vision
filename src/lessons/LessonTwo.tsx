@@ -57,10 +57,10 @@ function OpenerTwo() {
         </div>
 
         <div className="collage" aria-hidden="true">
-          <img src="/images/l2-hero-1.jpg" alt="" />
-          <img src="/images/l2-hero-2.jpg" alt="" />
-          <img src="/images/l2-hero-3.jpg" alt="" />
-          <img src="/images/l2-hero-4.jpg" alt="" />
+          <img src="images/l2-hero-1.jpg" alt="" />
+          <img src="images/l2-hero-2.jpg" alt="" />
+          <img src="images/l2-hero-3.jpg" alt="" />
+          <img src="images/l2-hero-4.jpg" alt="" />
         </div>
       </div>
     </section>
@@ -73,19 +73,19 @@ function OpenerTwo() {
 
 const dictionaryPictures = [
   {
-    src: "/images/l2-dict-1.jpg",
+    src: "images/l2-dict-1.jpg",
     alt: "A French–Persian dictionary cover.",
   },
   {
-    src: "/images/l2-dict-2.jpg",
+    src: "images/l2-dict-2.jpg",
     alt: "A monolingual Persian dictionary cover.",
   },
   {
-    src: "/images/l2-dict-3.jpg",
+    src: "images/l2-dict-3.jpg",
     alt: "A Spanish dictionary cover.",
   },
   {
-    src: "/images/l2-dict-4.jpg",
+    src: "images/l2-dict-4.jpg",
     alt: "A Persian–English dictionary cover.",
   },
 ];
@@ -328,7 +328,7 @@ function ConversationTwo() {
 
 const photoWordsTwo: { src: string; alt: string; caption: ReactNode }[] = [
   {
-    src: "/images/l2-word-1.jpg",
+    src: "images/l2-word-1.jpg",
     alt: "A plate of food containing a lot of fat.",
     caption: (
       <>
@@ -337,7 +337,7 @@ const photoWordsTwo: { src: string; alt: string; caption: ReactNode }[] = [
     ),
   },
   {
-    src: "/images/l2-word-2.jpg",
+    src: "images/l2-word-2.jpg",
     alt: "A dictionary entry for the word purpose.",
     caption: (
       <>
@@ -346,7 +346,7 @@ const photoWordsTwo: { src: string; alt: string; caption: ReactNode }[] = [
     ),
   },
   {
-    src: "/images/l2-word-3.jpg",
+    src: "images/l2-word-3.jpg",
     alt: "The chemical symbol C for carbon.",
     caption: (
       <>
@@ -355,7 +355,7 @@ const photoWordsTwo: { src: string; alt: string; caption: ReactNode }[] = [
     ),
   },
   {
-    src: "/images/l2-word-4.jpg",
+    src: "images/l2-word-4.jpg",
     alt: "The flag of the Islamic Republic of Iran.",
     caption: (
       <>
@@ -364,7 +364,7 @@ const photoWordsTwo: { src: string; alt: string; caption: ReactNode }[] = [
     ),
   },
   {
-    src: "/images/l2-word-5.jpg",
+    src: "images/l2-word-5.jpg",
     alt: "A student looking confused while the teacher is talking.",
     caption: (
       <>

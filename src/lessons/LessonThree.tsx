@@ -57,10 +57,10 @@ function OpenerThree() {
         </div>
 
         <div className="collage" aria-hidden="true">
-          <img src="/images/l3-hero-1.jpg" alt="" />
-          <img src="/images/l3-hero-2.jpg" alt="" />
-          <img src="/images/l3-hero-3.jpg" alt="" />
-          <img src="/images/l3-hero-4.jpg" alt="" />
+          <img src="images/l3-hero-1.jpg" alt="" />
+          <img src="images/l3-hero-2.jpg" alt="" />
+          <img src="images/l3-hero-3.jpg" alt="" />
+          <img src="images/l3-hero-4.jpg" alt="" />
         </div>
       </div>
     </section>
@@ -73,19 +73,19 @@ function OpenerThree() {
 
 const energyPictures = [
   {
-    src: "/images/l3-energy-1.jpg",
+    src: "images/l3-energy-1.jpg",
     alt: "Wind turbines turning in a field.",
   },
   {
-    src: "/images/l3-energy-2.jpg",
+    src: "images/l3-energy-2.jpg",
     alt: "Solar panels collecting sunshine.",
   },
   {
-    src: "/images/l3-energy-3.jpg",
+    src: "images/l3-energy-3.jpg",
     alt: "Green plants growing in pots.",
   },
   {
-    src: "/images/l3-energy-4.jpg",
+    src: "images/l3-energy-4.jpg",
     alt: "Water falling over a dam.",
   },
 ];
@@ -174,7 +174,7 @@ function GetReadyThree() {
       </Prompt>
       <figure className="saveFigure saveFigure--icons">
         <img
-          src="/images/l3-energy-icons.jpg"
+          src="images/l3-energy-icons.jpg"
           alt="Six energy source icons: plants, wind, coal, sunshine, nuclear and oil."
           loading="lazy"
         />
@@ -197,7 +197,7 @@ function GetReadyThree() {
       </Prompt>
       <figure className="saveFigure">
         <img
-          src="/images/l3-save.jpg"
+          src="images/l3-save.jpg"
           alt="A house illustration showing six ways to save energy, labelled A to F."
           loading="lazy"
         />
@@ -335,7 +335,7 @@ const photoWordsThree: {
   caption: ReactNode;
 }[] = [
   {
-    src: "/images/l3-word-1.jpg",
+    src: "images/l3-word-1.jpg",
     alt: "Oil, coal and natural gas, the three common fossil fuels.",
     contain: true,
     caption: (
@@ -345,12 +345,12 @@ const photoWordsThree: {
     ),
   },
   {
-    src: "/images/l3-word-2.jpg",
+    src: "images/l3-word-2.jpg",
     alt: "A map showing the Persian Gulf beside Iran.",
     caption: <>Iran is rich in oil resources.</>,
   },
   {
-    src: "/images/l3-word-3.jpg",
+    src: "images/l3-word-3.jpg",
     alt: "A renewable landscape with a house, wind turbines, sunshine and water.",
     contain: true,
     caption: (
@@ -360,7 +360,7 @@ const photoWordsThree: {
     ),
   },
   {
-    src: "/images/l3-word-4.jpg",
+    src: "images/l3-word-4.jpg",
     alt: "A factory sending waste into a river.",
     caption: (
       <>
@@ -369,7 +369,7 @@ const photoWordsThree: {
     ),
   },
   {
-    src: "/images/l3-word-5.jpg",
+    src: "images/l3-word-5.jpg",
     alt: "A new LED light bulb glowing in a lamp.",
     caption: (
       <>
@@ -378,7 +378,7 @@ const photoWordsThree: {
     ),
   },
   {
-    src: "/images/l3-word-6.jpg",
+    src: "images/l3-word-6.jpg",
     alt: "A man sitting on a balcony with coffee and a book.",
     caption: (
       <>
@@ -1284,22 +1284,22 @@ function WritingThree() {
       </Prompt>
       <div className="sportGrid" role="group" aria-label="Pictures of different sports">
         <img
-          src="/images/l3-sport-1.jpg"
+          src="images/l3-sport-1.jpg"
           alt="A bodybuilder posing."
           loading="lazy"
         />
         <img
-          src="/images/l3-sport-2.jpg"
+          src="images/l3-sport-2.jpg"
           alt="A table tennis player serving."
           loading="lazy"
         />
         <img
-          src="/images/l3-sport-3.jpg"
+          src="images/l3-sport-3.jpg"
           alt="A soccer player on the field."
           loading="lazy"
         />
         <img
-          src="/images/l3-sport-4.jpg"
+          src="images/l3-sport-4.jpg"
           alt="A model of a human heart."
           loading="lazy"
         />
@@ -1311,7 +1311,7 @@ function WritingThree() {
       </Prompt>
       <figure className="wideFigure wideFigure--map">
         <img
-          src="/images/l3-iran-map.jpg"
+          src="images/l3-iran-map.jpg"
           alt="A map of Iran and its neighbouring countries."
           loading="lazy"
         />

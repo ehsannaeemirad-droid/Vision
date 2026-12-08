@@ -3,7 +3,7 @@ import { Chapter, Nw, PhotoCard, Prompt } from "../components/Book";
 
 const photoCaptions: { src: string; alt: string; caption: ReactNode }[] = [
   {
-    src: "/images/look-1.jpg",
+    src: "images/look-1.jpg",
     alt: "A young man sitting on a cream sofa.",
     caption: (
       <>
@@ -12,7 +12,7 @@ const photoCaptions: { src: string; alt: string; caption: ReactNode }[] = [
     ),
   },
   {
-    src: "/images/look-2.jpg",
+    src: "images/look-2.jpg",
     alt: "Several pigeons gathered on the ground in a park.",
     caption: (
       <>
@@ -21,7 +21,7 @@ const photoCaptions: { src: string; alt: string; caption: ReactNode }[] = [
     ),
   },
   {
-    src: "/images/look-3.jpg",
+    src: "images/look-3.jpg",
     alt: "A father pointing at a child who is covering his ears.",
     caption: (
       <>
@@ -30,7 +30,7 @@ const photoCaptions: { src: string; alt: string; caption: ReactNode }[] = [
     ),
   },
   {
-    src: "/images/look-4.jpg",
+    src: "images/look-4.jpg",
     alt: "An elderly woman wearing a headscarf and glasses, smiling.",
     caption: (
       <>
@@ -40,7 +40,7 @@ const photoCaptions: { src: string; alt: string; caption: ReactNode }[] = [
     ),
   },
   {
-    src: "/images/look-5.jpg",
+    src: "images/look-5.jpg",
     alt: "The statue of Ferdowsi in front of his tomb near Toos.",
     caption: (
       <>
@@ -49,7 +49,7 @@ const photoCaptions: { src: string; alt: string; caption: ReactNode }[] = [
     ),
   },
   {
-    src: "/images/look-6.jpg",
+    src: "images/look-6.jpg",
     alt: "An older man and a younger man embracing.",
     caption: (
       <>
@@ -58,7 +58,7 @@ const photoCaptions: { src: string; alt: string; caption: ReactNode }[] = [
     ),
   },
   {
-    src: "/images/look-7.jpg",
+    src: "images/look-7.jpg",
     alt: "A mother sitting on the sand with her little daughter on her lap.",
     caption: (
       <>

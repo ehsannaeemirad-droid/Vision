@@ -37,7 +37,7 @@ export function PassiveVoice() {
       <div className="readerCard">
         <img
           className="readerCard__banner"
-          src="/images/hafez.jpg"
+          src="images/hafez.jpg"
           alt="The tomb of Hafez surrounded by trees in Shiraz."
           loading="lazy"
         />

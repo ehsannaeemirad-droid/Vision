@@ -33,10 +33,10 @@ export function Opener() {
         </div>
 
         <div className="collage" aria-hidden="true">
-        <img src="/images/hero-1.jpg" alt="" style={{ "--r": "-1.4deg" } as CSSProperties} />
-        <img src="/images/hero-2.jpg" alt="" style={{ "--r": "1.1deg" } as CSSProperties} />
-        <img src="/images/hero-3.jpg" alt="" style={{ "--r": "-0.8deg" } as CSSProperties} />
-        <img src="/images/hero-4.jpg" alt="" style={{ "--r": "1.5deg" } as CSSProperties} />
+        <img src="images/hero-1.jpg" alt="" style={{ "--r": "-1.4deg" } as CSSProperties} />
+        <img src="images/hero-2.jpg" alt="" style={{ "--r": "1.1deg" } as CSSProperties} />
+        <img src="images/hero-3.jpg" alt="" style={{ "--r": "-0.8deg" } as CSSProperties} />
+        <img src="images/hero-4.jpg" alt="" style={{ "--r": "1.5deg" } as CSSProperties} />
         </div>
       </div>
     </section>

@@ -50,7 +50,7 @@ export function ListeningSpeaking() {
         <p className="listeningCard__label">Conversation 1</p>
         <img
           className="listeningCard__art"
-          src="/images/listening-1.jpg"
+          src="images/listening-1.jpg"
           alt="A cartoon of a very busy man running with papers, a clock and a phone."
           loading="lazy"
         />
@@ -80,7 +80,7 @@ export function ListeningSpeaking() {
         <p className="listeningCard__label">Conversation 2</p>
         <img
           className="listeningCard__art listeningCard__art--photo"
-          src="/images/listening-2.jpg"
+          src="images/listening-2.jpg"
           alt="Two friends talking and smiling outdoors."
           loading="lazy"
         />

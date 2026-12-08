@@ -9,19 +9,19 @@ import {
 
 const matchingPhotos = [
   {
-    src: "/images/match-1.jpg",
+    src: "images/match-1.jpg",
     alt: "Two young men donating blood at a charity stand.",
   },
   {
-    src: "/images/match-2.jpg",
+    src: "images/match-2.jpg",
     alt: "A family cooking and laughing together in a kitchen.",
   },
   {
-    src: "/images/match-3.jpg",
+    src: "images/match-3.jpg",
     alt: "Two schoolgirls handing flowers to an older woman.",
   },
   {
-    src: "/images/match-4.jpg",
+    src: "images/match-4.jpg",
     alt: "A young man standing beside an elderly man in a wheelchair.",
   },
 ];

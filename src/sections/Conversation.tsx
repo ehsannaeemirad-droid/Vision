@@ -109,7 +109,7 @@ export function Conversation() {
         </aside>
         <PhotoCard
           className="convPhoto"
-          src="/images/dr-gharib.jpg"
+          src="images/dr-gharib.jpg"
           alt="A framed black-and-white portrait of Dr. Mohammad Gharib on a clinic wall, beside a green plant."
         />
       </div>
@@ -135,7 +135,7 @@ export function Conversation() {
 
       <img
         className="convBuilding"
-        src="/images/medical-center.jpg"
+        src="images/medical-center.jpg"
         alt="The Children’s Medical Center building in Tehran, seen from the street."
         loading="lazy"
       />
