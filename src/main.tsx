@@ -12,3 +12,14 @@ createRoot(document.getElementById("root")!).render(
     <App />
   </StrictMode>,
 );
+
+// The production build ships service-worker.js at the base path. It caches the
+// page, images and fonts so the lesson also works with no network.
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    const url = new URL("service-worker.js", document.baseURI).href;
+    navigator.serviceWorker.register(url).catch((error: unknown) => {
+      console.warn("Service worker registration failed", error);
+    });
+  });
+}
